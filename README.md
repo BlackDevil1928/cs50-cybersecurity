@@ -4,6 +4,7 @@ A personal repository containing solutions, notes, and supporting files for the 
 
 ## Table of contents
 - [Securing Accounts](assignment/week0.md)
+- [Securing Data](assignment/week1.md)
 <!-- - [Repository structure](#repository-structure)
 - [Getting started](#getting-started)
 - [How to run assignments](#how-to-run-assignments)
